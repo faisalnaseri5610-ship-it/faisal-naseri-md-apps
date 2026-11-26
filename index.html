@@ -33,7 +33,7 @@ const apps=[
     "name": "Faisal Naseri MD Ban Checker",
     "version": "2.21.13.28",
     "icon": "🤖",
-    "file": "downloads/ban-checker.apk",
+    "file": "https://github.com/faisalnaseri5610-ship-it/faisal-naseri-md-apps/releases/download/v1.0.0/ban-checker.apk",
     "description": "A utility app described by its supplied APK filename. Review its permissions and behavior before installing.",
     "category": "Android app"
   },
@@ -42,7 +42,7 @@ const apps=[
     "name": "Dark Legend Faisal Naseri MD WhatsApp Ban App",
     "version": "Version not verified",
     "icon": "👑",
-    "file": "downloads/whatsapp-ban-app.apk",
+    "file": "https://github.com/faisalnaseri5610-ship-it/faisal-naseri-md-apps/releases/download/v1.0.0/whatsapp-ban-app.apk",
     "description": "WhatsApp-related utility. The exact features and compatibility have not been independently verified.",
     "category": "Android app"
   },
@@ -51,7 +51,7 @@ const apps=[
     "name": "Faisal Naseri Ban Number",
     "version": "1.0",
     "icon": "🛡️",
-    "file": "downloads/ban-number.apk",
+    "file": "https://github.com/faisalnaseri5610-ship-it/faisal-naseri-md-apps/releases/download/v1.0.0/ban-number.apk",
     "description": "A number-related utility. Check the app's permissions and only use it in ways that follow the relevant service rules.",
     "category": "Android app"
   },
@@ -60,12 +60,12 @@ const apps=[
     "name": "Faisal MD Piano",
     "version": "12.0.24",
     "icon": "🎹",
-    "file": "downloads/piano.apk",
+    "file": "https://github.com/faisalnaseri5610-ship-it/faisal-naseri-md-apps/releases/download/v1.0.0/piano.apk",
     "description": "Piano app. Explore the supplied Android release.",
     "category": "Android app"
   }
 ];
 const grid=document.getElementById('appGrid'),empty=document.getElementById('empty');
-function render(list){grid.innerHTML='';list.forEach(app=>{const card=document.createElement('article');card.className='card';const top=document.createElement('div');top.className='app-top';const icon=document.createElement('div');icon.className='app-icon';icon.textContent=app.icon;const details=document.createElement('div');const name=document.createElement('div');name.className='app-name';name.textContent=app.name;const meta=document.createElement('div');meta.className='meta';meta.textContent=app.category+' · '+app.version;details.append(name,meta);top.append(icon,details);const desc=document.createElement('p');desc.className='description';desc.textContent=app.description;const bottom=document.createElement('div');bottom.className='card-bottom';const status=document.createElement('span');status.className='version';status.textContent='APK download';const link=document.createElement('a');link.className='download';link.href=app.file;link.textContent='Download APK';link.setAttribute('download','');bottom.append(status,link);card.append(top,desc,bottom);grid.append(card)});empty.hidden=list.length>0}
+function render(list){grid.innerHTML='';list.forEach(app=>{const card=document.createElement('article');card.className='card';const top=document.createElement('div');top.className='app-top';const icon=document.createElement('div');icon.className='app-icon';icon.textContent=app.icon;const details=document.createElement('div');const name=document.createElement('div');name.className='app-name';name.textContent=app.name;const meta=document.createElement('div');meta.className='meta';meta.textContent=app.category+' · '+app.version;details.append(name,meta);top.append(icon,details);const desc=document.createElement('p');desc.className='description';desc.textContent=app.description;const bottom=document.createElement('div');bottom.className='card-bottom';const status=document.createElement('span');status.className='version';status.textContent='APK download';const link=document.createElement('a');link.className='download';link.href=app.file;link.textContent='Download APK';bottom.append(status,link);card.append(top,desc,bottom);grid.append(card)});empty.hidden=list.length>0}
 render(apps);document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.toLowerCase();render(apps.filter(a=>(a.name+' '+a.category+' '+a.description).toLowerCase().includes(q)))});document.getElementById('year').textContent=new Date().getFullYear();
 </script></body></html>
